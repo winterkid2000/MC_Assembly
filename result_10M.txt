@@ -1,0 +1,9 @@
+histories=10000000
+exit_crossings=150770
+exit_fraction=0.015077
+fluence_cm-2_source-1=1.54123404e-05
+fluence_rel_se=0.00347713
+local_dose_Gy_source-1=6.44377235e-16
+dose_rel_se=0.000844733
+energy_balance_MeV_source-1=2
+cpu_seconds=2.686470
